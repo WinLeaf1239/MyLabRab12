@@ -1,0 +1,621 @@
+*{
+    margin: 0;
+    padding: 0px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    letter-spacing: 0%;
+}
+
+.container{
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+}
+
+.poppins{
+    font-family: "Poppins", sans-serif;
+}
+
+.sans{
+    font-family: "Public Sans" , sans-serif;
+}
+
+/* <---------------------------------------------------------------- Header -------------------------------------------------------------> */
+
+header a{
+    text-decoration: none;
+    color:#606060
+}
+
+.hlink-text{
+    font-weight: 500;
+    line-height: 27px;
+    text-transform: uppercase;
+    display: flex;
+    gap:53px;
+    margin-left: 57px
+}
+
+
+.butin{
+    gap:30px
+}
+
+.hinp{
+    margin-left: 117px;
+    padding: 18px 60px 18px 22px;
+    background-color: #EDEDED;
+    border-radius: 15px;
+}
+
+.blackbutton{
+    padding: 16px 24px;
+    background-color: #141416;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    border-radius: 16px;
+}
+
+.flex1{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.inpredacthea{
+    border: none;
+    outline: none;
+    background-color: #EDEDED;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 117%;
+    letter-spacing: -2%;
+}
+
+.firstsec{
+    margin-top: 45px;
+    margin-bottom: 111px;
+}
+
+.headermoba{
+    display: none;
+}
+
+.Headtex{
+    display: none;
+}
+
+
+
+/*<--------------------------------------------------------------FIRST-SEC------------------------------------------------------------------------>*/
+
+
+
+.greyline{
+    width: 195px;
+    height: 1px;
+    background-color: #c0c0c0;
+    margin-bottom: -60px;
+    margin-left: 100px;
+}
+
+
+.h1-text{
+    font-weight: 600;
+    font-size: 75px;
+    line-height: 120%;
+    letter-spacing: -3px;
+    max-width: 567px;
+    margin-bottom: 16px;
+}
+
+.basictext{
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    max-width: 499px;
+    color: #676767;
+    margin-bottom: 45px;
+}
+
+.spantext{
+    font-weight: 600;
+    color: #141416;
+}
+
+.blacbu{
+    padding: 18px 30px;
+    background-color: #141416;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 1%;
+    text-transform: uppercase;
+    border-radius: 12px;
+}
+
+.whitebutton{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 1%;
+    text-transform: uppercase;
+    padding: 18px 21px;
+    border: 1.5px solid #000000;
+    border-radius: 12px;
+}
+
+.bigtext{
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 46px;
+    letter-spacing: 0%;
+    color: #141416;
+    margin-bottom: 6px;
+}
+
+.baste{
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    color: #848586;
+    margin-top: 82px;
+    gap:65px;
+}
+
+.sec1{
+    max-width: 1440px;
+    margin: 0 auto;
+    margin-bottom: 123px;
+}
+
+.glavdiv{
+    display: flex;
+    justify-content: space-between;
+}
+
+.seclef{
+    padding-left: 98px;
+}
+
+.buttons{
+    display: flex;
+    gap: 23px;
+}
+
+.mobtex{
+    display: none;
+}
+
+.dopmob{
+    display: none;
+}
+
+.mobline{
+    display: none;
+}
+
+
+
+/* <-----------------------------------------------------------------2SEC---------------------------------------------------------------------> */
+
+.h2sec2{
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 27px;
+    letter-spacing: 0px;
+    color: #C5C5C5;
+    display: flex;
+    justify-content: center;
+    margin: 70px auto 100px auto;
+    
+}
+
+.cards{
+    display: flex;
+    gap: 40px;
+    margin-left:-3%; 
+    padding-bottom: 114px;
+}
+
+.sec2{
+    padding: 70px 0 130px 0;
+    background-color: #F1F1F1;
+    overflow: hidden; 
+}
+
+.card{
+    background: #ffffff;
+    border-radius: 23px;    
+    padding: 14px 20px 14px 14px;
+    text-align: left;
+    box-sizing: border-box;
+    width: 19.5vw;
+}
+
+
+
+
+@media (min-width:1024px) and (max-width:1439px)   {
+
+    *{
+        margin: 0;
+        padding: 0px;
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 18px;
+        letter-spacing: 0%;
+    }
+    .container{
+        max-width: 889px;
+        margin: 0 auto;
+    }
+
+/* <---------------------------------------------------------------- Header -------------------------------------------------------------> */
+
+    .imghea{
+        width: 37px;
+        height: auto;
+    }
+
+
+    .hlink-text{
+        line-height: 19px;
+        font-size: 12px;
+        text-transform: uppercase;
+        display: flex;
+        gap:38px;
+        margin-left: 40px;
+        letter-spacing: 0%;
+    }
+
+    header a{
+        font-weight: 500;
+        line-height:19px;
+        font-size: 12px;
+    }
+
+    .butin{
+        gap:20px
+    }
+
+    .hinp{
+        margin-left: 83px;
+        padding: 12px 58px 12px 16px;
+        background-color: #EDEDED;
+        border-radius: 15px;
+    }
+
+    .blackbutton{
+        padding: 11px 17px;
+        background-color: #141416;
+        color: #FFFFFF;
+        font-weight: 600;
+        font-size: 11px;
+        line-height: 17px;
+        text-transform: uppercase;
+        border-radius: 12px;
+        white-space: nowrap;
+    }
+
+    .flex1{
+        display: flex;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .firstsec{
+        margin-top: 32px;
+        margin-bottom: 79px;
+    }
+
+    .inpredacthea{
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 117%;
+        letter-spacing: -2%;
+    }
+
+/*<--------------------------------------------------------------FIRST-SEC------------------------------------------------------------------------>*/
+
+
+
+    .greyline{
+        width: 138px;
+        height: 1px;
+        background-color: #c0c0c0;
+        margin-bottom: -10px;
+        margin-left: 70px;
+    }
+
+
+    .h1-text{
+        font-weight: 600;
+        font-size: 53px;
+        line-height: 120%;
+        letter-spacing: -2px;
+        max-width: 403px;
+        margin-bottom: 12px;
+    }
+
+    .basictext{
+        font-size: 13px;
+        line-height: 20px;
+        letter-spacing: 0px;
+        max-width: 355px;
+        color: #676767;
+        margin-bottom: 32px;
+    }
+
+    .spantext{
+        font-size: 13px;
+        line-height: 20px;
+        letter-spacing: 0px;
+        font-weight: 600;
+        color: #141416;
+    }
+
+    .blacbu{
+        padding: 13px 20.5px;
+        background-color: #141416;
+        color: #FFFFFF;
+        font-weight: 500;
+        font-size: 11.5px;
+        line-height: 100%;
+        letter-spacing: 1%;
+        text-transform: uppercase;
+        border-radius: 9px;
+    }
+
+    .whitebutton{
+        font-weight: 500;
+        font-size: 11.5px;
+        line-height: 100%;
+        letter-spacing: 1%;
+        text-transform: uppercase;
+        padding: 13px 15px;
+        border: 1px solid #000000;
+        border-radius: 9px;
+    }
+
+    .bigtext{
+        font-weight: 600;
+        font-size: 26px;
+        line-height: 33px;
+        letter-spacing: 0px;
+        color: #141416;
+        margin-bottom: 4px;
+    }
+
+    .baste{
+        font-weight: 500;
+        font-size: 9px;
+        line-height: 13px;
+        letter-spacing: 0px;
+        color: #848586;
+        margin-top: 58px;
+        gap:46px;
+    }
+
+    .sec1{
+        max-width: 1024px;
+        margin: 0 auto;
+        margin-bottom: 95px;
+    }
+
+    .seclef{
+        padding-left: 70px;
+    }
+
+    .buttons{
+        display: flex;
+        gap: 16px;
+    }
+
+    .imsec2{
+        height: 394px;
+        width: 554px;
+    }
+    .mobtex{
+        display: none;
+    }
+    .dopmob{
+        display: none;
+    }
+
+    .mobline{
+        display: none;
+    }
+}
+
+
+
+
+@media (min-width:375px) and (max-width:1023px) {
+
+    .container{
+        max-width: 317px;
+        margin: 0 auto;
+    }
+
+    .hlink-text,
+    .butin{
+        display: none;
+    }
+
+    .headermoba{
+        display: block;
+    }
+
+    .Headtex{
+        display: block;
+        font-weight: 600;
+        font-size: 21px;
+        line-height: 130%;
+        margin: auto 141px auto 7px;
+    }
+
+    .mobaflex{
+        display: flex;
+        align-items: center;
+    }
+
+    .firstsec{
+        margin-top: 30px;
+        margin-bottom: 74px;
+        padding-bottom: 30px;
+        border-bottom: 0.5px solid #CBCBCB;
+    }
+    /*<--------------------------------------------------------------FIRST-SEC------------------------------------------------------------------------>*/
+
+
+
+    .flexmobglav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .greyline{
+        display: none;
+    }
+
+    .mobline{
+        display: flex;
+        align-items: center;
+        color: #c0c0c0;
+        font-weight: 600;
+        font-size: 9px;
+        line-height: 120%;
+        letter-spacing: 1.23px;
+        margin: 0px auto 6px auto;
+    }
+
+    .mobline::before{
+        content: "";
+        width: 33px;
+        height: 1px;
+        background-color: #c0c0c0;
+        margin-right: 12px;
+    }
+
+    .mobtex{
+        display: block;
+        font-weight: 600;
+        font-size: 9px;
+        line-height: 120%;
+        letter-spacing: 1px;
+        color: #c0c0c0;
+    }
+
+
+    .h1-text{
+        font-weight: 600;
+        font-size: 47px;
+        line-height: 120%;
+        letter-spacing: -2px;
+        max-width: 311px;
+        margin-bottom: 10px;
+    }
+
+    .basictext{
+        font-size: 11px;
+        line-height: 18px;
+        letter-spacing: 0px;
+        max-width: 315px;
+        color: #676767;
+        margin-bottom: 42px;
+    }
+
+    .spantext{
+        font-size: 11px;
+        line-height: 18px;
+        letter-spacing: 0px;
+        font-weight: 600;
+        color: #141416;
+    }
+
+    .blacbu{
+        padding: 15px 21px;
+        background-color: #141416;
+        color: #FFFFFF;
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 100%;
+        letter-spacing: 1%;
+        text-transform: uppercase;
+        border-radius: 9px;
+    }
+
+    .whitebutton{
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 100%;
+        letter-spacing: 1%;
+        text-transform: uppercase;
+        padding: 15px;
+        border: 1px solid #000000;
+        border-radius: 9px;
+    }
+
+    .baste{
+        display: none;
+    }
+
+    .sec1{
+        max-width: 375px;
+        margin: 0 auto 90px auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center
+    }
+
+    .seclef{
+        padding: 0px;
+    }
+
+    .buttons{
+        display: flex;
+        gap: 17px;
+        margin-bottom: 19px;
+        justify-content: center;
+    }
+
+    .dopmob{
+        display: flex;
+        margin-bottom: 61px;
+        justify-content: center;
+        align-items: flex-end;
+    }
+
+    .mobcil{
+        display: flex;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 19px;
+        letter-spacing: 0px;
+        color: #c0c0c0;
+    }
+
+    .imsec2{
+        height: 295px;
+        width: 400px;
+    }
+    
+    .dopikmob{
+        display: flex;
+        margin-left: 16px;
+        gap: 7px
+    }
+}
