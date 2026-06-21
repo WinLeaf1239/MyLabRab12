@@ -7,6 +7,18 @@
     letter-spacing: 0%;
 }
 
+.curs{
+    cursor: pointer;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.mainch{
+    background-color: #F9F9F9;
+}
+
 .container{
     max-width: 1250px;
     margin: 0 auto;
@@ -64,6 +76,11 @@ header a{
     border-radius: 16px;
 }
 
+.blackbutton:hover{
+    background-color: blue;
+    color: #FFFFFF;
+}
+
 .flex1{
     display: flex;
     align-items: center;
@@ -78,6 +95,7 @@ header a{
     font-size: 15px;
     line-height: 117%;
     letter-spacing: -2%;
+    color: #22C55E;
 }
 
 .firstsec{
@@ -143,6 +161,11 @@ header a{
     border-radius: 12px;
 }
 
+.blacbu:hover{
+    background-color: blue;
+    color: #FFFFFF;
+}
+
 .whitebutton{
     font-weight: 500;
     font-size: 16px;
@@ -152,6 +175,11 @@ header a{
     padding: 18px 21px;
     border: 1.5px solid #000000;
     border-radius: 12px;
+}
+
+.whitebutton:hover{
+    background-color: blue;
+    color: #FFFFFF;
 }
 
 .bigtext{
@@ -221,18 +249,26 @@ header a{
     
 }
 
+.container2sec{
+    max-width: 1565px;
+    margin: auto
+}
+
 .cards{
     display: flex;
     gap: 40px;
-    margin-left:-3%; 
+    margin-left:-2.5%; 
     padding-bottom: 114px;
 }
 
 .sec2{
-    padding: 70px 0 130px 0;
     background-color: #F1F1F1;
-    overflow: hidden; 
 }
+
+.save{
+    overflow: hidden;
+}
+
 
 .card{
     background: #ffffff;
@@ -240,14 +276,483 @@ header a{
     padding: 14px 20px 14px 14px;
     text-align: left;
     box-sizing: border-box;
-    width: 19.5vw;
+}
+
+.bignft{
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    margin-top: 19px;
+    margin-bottom: 14px;
+}
+
+.bitnft{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0.1px;
+    color: #94A3B8;
+    margin-bottom: 5px;
+}
+
+.dopnft{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.dopnft::before{
+    content: url(/images/mdiethereum.svg);
+}
+
+.buttonnft{
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0.1px;
+    padding: 15px 25px;
+    color: #FFFFFF;
+    background-color: #141416;
+    border-radius: 11px;
+}
+
+.buttonnft:hover{
+    background-color: blue;
+    color: #FFFFFF;
+}
+
+.flexsmech{
+    display: flex;
+    gap: 40px;
+}
+
+
+.controls {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.sonic{
+    position: absolute;
+    right: 0.5%;
+    bottom: -170px;
 }
 
 
 
+/* <-----------------------------------------------------------------3SEC---------------------------------------------------------------------> */
+
+.sec3{
+    margin-top: 210px;
+}
+
+.contsec3{
+    max-width: 1250px;
+    margin: auto;
+}
+
+.h2texsec3{
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 44.75px;
+    letter-spacing: 0px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 90px;
+}
+
+
+.maingrid,
+.colgrid{
+    display: grid;
+    grid-template-columns: 3fr 1.5fr 1.5fr 1.5fr 1.5fr 1.5fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.colgrid{
+    padding-bottom: 26px;
+    margin-top: 41px;
+    border-bottom: 2px solid #EBE9E9;
+}
+
+.flex123{
+    display: flex;
+    align-items: center;
+    gap: 23.5px;    
+}
+
+.flex3{
+    display: flex;
+    flex-direction: column;
+    gap:2px;
+}
+
+.maintext{
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 130%;
+    letter-spacing: 1%;
+    color: #93989A;
+}
+
+.bigs3{
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 140%;
+    letter-spacing: 0px;
+}
+
+.smalls3{
+    font-weight: 400;
+    font-size: 22.76px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    color: #64748B;
+}
+
+.sig{
+    font-weight: 600;
+    font-size: 24.5px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    display: flex;
+    gap: 3.5px;
+}
+
+.sig::before{
+    content: url(/images/mdi_ethereum\(1\).svg);
+}
+
+.green{
+    font-weight: 500;
+    font-size: 24.5px;
+    line-height: 130%;
+    letter-spacing: 1px;
+    color: #10C352;
+}
+
+.simple{
+    font-weight: 500;
+    font-size: 23.5px;
+    line-height: 130%;
+    letter-spacing: 1px;
+}
+
+.asec3{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 85px;
+}
+
+.sec3link{
+    font-weight: 500;
+    font-size: 17.5px;
+    line-height: 40px;
+    letter-spacing: -0.1px;
+    color: #ACADB9;
+    text-decoration: none;
+}
+
+.mobicon,
+.mobtabl{
+    display: none;
+}
+
+/* <-----------------------------------------------------------------4SEC---------------------------------------------------------------------> */
+
+.cont4{
+    max-width: 1250px;
+    margin: auto;
+}
+
+.flex4s{
+    display: flex;
+    gap:40px;
+}
+
+.fircar{
+    margin-top: 100px;
+    margin-bottom: 68px;
+}
+
+.h2sec4{
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 27px;
+    letter-spacing: 0px;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 65px;
+}
+
+.butssec4{
+    background: #F9F9F9;
+    border: 2.2px solid #141416;
+    border-radius: 13px;
+    padding: 16px 20px;
+    font-size: 15px;
+    line-height: 150%;
+    font-weight: 600;
+    color: #1A202C;
+    cursor: pointer;
+    gap: 8px; 
+}
+
+.butssec4:hover{
+    background-color: blue;
+    color: #FFFFFF;
+}
+
+.buts4{
+    display: flex;
+    gap: 22px;
+    justify-content: center;
+}
+
+.asec4{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 100px;
+}
+
+/* <-----------------------------------------------------------------5SEC---------------------------------------------------------------------> */
+
+.cont5{
+    max-width: 1250px;
+    margin: auto;
+}
+
+.sec5{
+    padding-top: 75px;
+    margin-top: 103px;
+    border-top: 1px solid #CBCBCB;
+}
+
+.flex5{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.h3texsec5{
+    max-width: 461px;
+    margin-bottom: 33px;
+}
+
+.white{
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 54.5px;
+    letter-spacing: 0px;
+    color: #C5C5C5;
+}
+
+.norm{
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 54.5px;
+    letter-spacing: 0px;
+    color: #18181B;
+}
+
+.lishk{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+ul{
+    list-style-type: none;
+}
+
+.butsec5{
+    margin-top: 70px;
+    padding: 18px 21px;
+    color: #FFFFFF;
+    background-color: #000000;
+    border-radius: 12px;
+    font-size: 14.7px;
+    line-height: 18.5px;
+}
+
+.butsec5:hover{
+    background-color: blue;
+    color: #FFFFFF;
+}
+
+.imgsecMob5{
+    display: none;
+}
+
+/* <-----------------------------------------------------------------6 SEC---------------------------------------------------------------------> */
+
+.sec6{
+    margin-top: 180px;
+}
+
+.contsec6{
+    max-width: 1245px;
+    border-radius: 30px;
+    background-color: #141416;
+    margin: auto;
+}
+
+.flex6-1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.mega{
+    margin: 44px 291px 52px 66px;
+}
+
+.flex6{
+    display: flex;
+    gap: 30.5px;
+}
+
+.hsec6{
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 130%;
+    letter-spacing: 1%;
+    color: #FFFFFF;
+}
+
+.bas6sec{
+    margin-top: 12.5px;
+    margin-bottom: 50.5px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: 1%;
+    color: #D4D4D4;
+    opacity: 60%;
+}
+
+.whibu{
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 130%;
+    letter-spacing: 1%;
+    color: #141416;
+    background-color: #FFFFFF;
+    border-radius: 12.2px;
+    padding: 20px 25px;
+}
+
+.darkbu{
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 130%;
+    letter-spacing: 1%;
+    color: #FFFFFF;
+    background-color: #141416;
+    border: 3px solid #FFFFFF;
+    border-radius: 12.2px;
+    padding: 20px 25px;
+}
+
+.darkbu:hover{
+    background-color: blue;
+    color: #FFFFFF;
+}
+
+.whibu:hover{
+    background-color: blue;
+    color: #FFFFFF;
+}
+
+.img6{
+    width: 390px;
+    height: auto;
+}
+
+/* <---------------------------------------------------------------- Footer -------------------------------------------------------------> */
+
+.footik{
+    background-color: #141416;
+    margin-top: 160px;
+}
+
+.contfoot{
+    max-width: 1250px;
+    margin: auto;
+}
+
+.flexfoot{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 25px;
+    padding-top: 92px;
+    border-bottom: 1px solid #818181;
+    margin: 0px auto 57px auto;
+}
+
+.h3foot{
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+footer a{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26.7px;
+    letter-spacing: 0px;
+    text-decoration: none;
+    color: #B9B9B9;
+}
+
+.footlin{
+    display: flex;
+    gap: 70px;
+}
+
+.fotex{
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: #999999;
+}
+
+.foot2{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 81px;
+}
+
+.flexgru{
+    display: flex;
+    align-items: center;
+    gap: 54px;
+}
+
+.flexices{
+    display: none;
+}
 
 @media (min-width:1024px) and (max-width:1439px)   {
-
     *{
         margin: 0;
         padding: 0px;
@@ -436,10 +941,501 @@ header a{
     .mobline{
         display: none;
     }
+
+/* <-----------------------------------------------------------------2SEC---------------------------------------------------------------------> */
+    .h2sec2{
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 19px;
+        letter-spacing: 0px;
+        color: #C5C5C5;
+        display: flex;
+        justify-content: center;
+        margin: 50px auto 70px auto;
+        
+    }
+
+    .container2sec{
+        max-width: 1113px;
+        margin: auto
+    }
+
+
+    .cards{
+        display: flex;
+        gap: 28px;
+        margin-left:-2.5%; 
+        padding-bottom: 81px;
+    }
+
+    .img1,
+    .img2,
+    .img3,
+    .img4,
+    .img5{
+        width: 180px;
+        height: auto;
+    }
+    .card{
+        background: #ffffff;
+        border-radius: 17px;    
+        padding: 10px 15px 10px 10px;
+        text-align: left;
+        box-sizing: border-box;
+    }   
+
+    .bignft{
+        font-weight: 600;
+        font-size: 15px;
+        line-height: 140%;
+        letter-spacing: 0px;
+        margin-top: 13px;
+        margin-bottom: 10px;
+    }
+
+    .bitnft{
+        font-weight: 400;
+        font-size: 10px;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        color: #94A3B8;
+        margin-bottom: 3px;
+    }
+
+    .dopnft{
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 150%;
+        letter-spacing: 0px;
+        display: flex;
+        align-items: center;
+        gap: 2px;
+    }
+
+    .dopnft::before{
+        content: url(/images/mdiethereum.svg);
+    }
+
+    .buttonnft{
+        font-weight: 600;
+        font-size: 10px;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        padding: 11px 17.5px;
+        color: #FFFFFF;
+        background-color: #141416;
+        border-radius: 9px;
+    }
+
+    .flexsmech{
+        display: flex;
+        gap: 28px;
+    }
+
+    .normik{
+        width: 118px;
+        height: auto;
+    }
+
+    .controls{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        position: relative;
+        margin-bottom: 0px;
+    }
+
+    .sonic{
+        width: 300px;
+        height: auto;
+        position: absolute;
+        right: 1%;
+        bottom: -110px;
+    }
+
+
+    /* <-----------------------------------------------------------------3SEC---------------------------------------------------------------------> */
+
+    .sec3{
+        margin-top: 150px;
+    }
+
+    .contsec3{
+        max-width: 890px;
+        margin: auto;
+    }
+
+    .h2texsec3{
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 32px;
+        letter-spacing: 0px;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 64.5px;
+    }
+
+
+    .maingrid,
+    .colgrid{
+        display: grid;
+        grid-template-columns: 3fr 1.5fr 1.5fr 1.5fr 1.5fr 1.5fr;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .colgrid{
+        padding-bottom: 20px;
+        margin-top: 29px;
+        border-bottom: 2px solid #EBE9E9;
+    }
+
+    .flex123{
+        display: flex;
+        align-items: center;
+        gap: 17px;    
+    }
+
+    .flex3{
+        display: flex;
+        flex-direction: column;
+        gap:1px;
+    }
+
+    .maintext{
+        font-weight: 500;
+        font-size: 15.5px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #93989A;
+    }
+
+    .bigs3{
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 140%;
+        letter-spacing: 0px;
+    }
+
+    .smalls3{
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0px;
+        color: #64748B;
+    }
+
+    .sig{
+        font-weight: 600;
+        font-size: 17.5px;
+        line-height: 140%;
+        letter-spacing: 0px;
+        display: flex;
+        gap: 2.5px;
+        align-items: center;
+    }
+
+    .sig::before{
+        content: url(/images/mdi_ethereum\(1\).svg);
+
+    }
+
+    .green{
+        font-weight: 500;
+        font-size: 17.5px;
+        line-height: 130%;
+        letter-spacing: 1px;
+        color: #10C352;
+    }
+
+    .simple{
+        font-weight: 500;
+        font-size: 17px;
+        line-height: 130%;
+        letter-spacing: 1px;
+    }
+
+    .asec3{
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 60px;
+    }
+
+    .sec3link{
+        font-weight: 500;
+        font-size: 12.5px;
+        line-height: 28.5px;
+        letter-spacing: -0.1px;
+        color: #ACADB9;
+        text-decoration: none;
+    }
+
+/* <-----------------------------------------------------------------4SEC---------------------------------------------------------------------> */
+
+    .cont4{
+        max-width: 890px;
+        margin: auto;
+    }
+
+    .flex4s{
+        display: flex;
+        gap:28.5px;
+    }
+
+    .fircar{
+        margin-top: 71px;
+        margin-bottom: 48px;
+    }
+
+    .h2sec4{
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 19px;
+        letter-spacing: 0px;
+        display: flex;
+        justify-content: center;
+        margin-top: 70px;
+        margin-bottom: 45px;
+    }
+
+    .butssec4{
+        background: #F9F9F9;
+        border: 2px solid #141416;
+        border-radius: 9.5px;
+        padding: 11.5px 18.5px;
+        line-height: 150%;
+        font-size: 11px;
+        font-weight: 600;
+        color: #1A202C;
+        cursor: pointer;
+        gap: 6px; 
+    }
+
+    .buts4{
+        display: flex;
+        gap: 15.5px;
+        justify-content: center;
+    }
+
+    .asec4{
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 73px;
+    }
+
+    /* <-----------------------------------------------------------------5SEC---------------------------------------------------------------------> */
+
+    .cont5{
+        max-width: 890px;
+        margin: auto;
+    }
+
+    .sec5{
+        padding-top: 53px;
+        margin-top: 73px;
+        border-top: 1px solid #CBCBCB;
+    }
+
+    .h3texsec5{
+        max-width: 328px;
+        margin-bottom: 24px;
+    }
+
+    .white{
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 38.7px;
+        letter-spacing: 0px;
+        color: #C5C5C5;
+    }
+
+    .norm{
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 38.7px;
+        letter-spacing: 0px;
+        color: #18181B;
+    }
+
+    .lishk{
+        font-weight: 400;
+        font-size: 11.3px;
+        line-height: 22.7   px;
+        letter-spacing: 0px;
+        display: flex;
+        align-items: center;
+        gap: 8.5px;
+        margin-top: 8px;
+    }
+
+    .butsec5{
+        margin-top: 50px;
+        padding: 13px 12px;
+        color: #FFFFFF;
+        background-color: #000000;
+        border-radius: 9px;
+        font-size: 10.5px;
+        line-height: 13px;
+        letter-spacing: 0%;
+    }
+
+    .imgsec5{
+        width: 595px;
+        height: auto;
+    }
+
+    .imgsecMob5{
+        display: none;
+    }
+
+
+/* <-----------------------------------------------------------------6 SEC---------------------------------------------------------------------> */
+
+    .sec6{
+        margin-top: 129px;
+    }
+
+    .contsec6{
+        max-width: 886px;
+        border-radius: 22px;
+        background-color: #141416;
+        margin: auto;
+    }
+
+    .flex6-1{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .mega{
+        margin: 31.5px 206px 36.5px 47px;
+    }
+
+    .flex6{
+        display: flex;
+        gap: 21.7px;
+    }
+
+    .hsec6{
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #FFFFFF;
+    }
+
+    .bas6sec{
+        margin-top: 8px;
+        margin-bottom: 35.5px;
+        font-weight: 500;
+        font-size: 14.5px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #D4D4D4;
+        opacity: 60%;
+    }
+
+    .whibu{
+        font-weight: 600;
+        font-size: 15.2px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #141416;
+        background-color: #FFFFFF;
+        border-radius: 12.2px;
+        padding: 14px 18px;
+    }
+
+    .darkbu{
+        font-weight: 600;
+        font-size: 15.2px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #FFFFFF;
+        background-color: #141416;
+        border: 3px solid #FFFFFF;
+        border-radius: 12.2px;
+        padding: 14px 18px;
+    }
+
+    .img6{
+        width: 277px;
+        height: auto;
+    }
+
+/* <---------------------------------------------------------------- Footer -------------------------------------------------------------> */
+
+    .footik{
+        background-color: #141416;
+        margin-top: 114px;
+    }
+
+    .contfoot{
+        max-width: 888px;
+        margin: auto;
+    }
+
+    .flexfoot{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 17.7px;
+        padding-top: 65.5px;
+        border-bottom: 1px solid #818181;
+        margin: 0px auto 40.5px auto;
+    }
+
+    .h3foot{
+        font-weight: 600;
+        font-size: 21.3px;
+        line-height: 130%;
+        letter-spacing: 0px;
+        color: #FFFFFF;
+    }
+
+    footer a{
+        font-weight: 500;
+        font-size: 12.7px;
+        line-height: 19px;
+        letter-spacing: 0px;
+        text-decoration: none;
+        color: #B9B9B9;
+    }
+
+    .footlin{
+        display: flex;
+        gap: 50px;
+    }
+
+    .fotex{
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 17.8px;
+        letter-spacing: 0px;
+        color: #999999;
+    }
+
+    .foot2{
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 57.5px;
+    }
+
+    .flexgru{
+        display: flex;
+        align-items: center;
+        gap: 38.3px;
+    }
+
+    .fotimg{
+        width: 46px;
+        height: auto;
+    }
+
+    .flexices{
+        display: none;
+    }
 }
-
-
-
 
 @media (min-width:375px) and (max-width:1023px) {
 
@@ -617,5 +1613,589 @@ header a{
         display: flex;
         margin-left: 16px;
         gap: 7px
+    }
+
+/* <-----------------------------------------------------------------2SEC---------------------------------------------------------------------> */
+    .h2sec2{
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 27px;
+        letter-spacing: 0px;
+        color: #C5C5C5;
+        display: flex;
+        justify-content: center;
+        margin: 57px auto 63px auto;
+    }
+
+    .container2sec{
+        max-width: 1113px;
+        margin:auto
+    }
+
+
+    .cards{
+        display: flex;
+        gap: 28px;
+        margin-left:-2.5%; 
+        padding-bottom: 60px;
+    }
+
+    .img1,
+    .img2,
+    .img3,
+    .img4,
+    .img5{
+        width: 180px;
+        height: auto;
+    }
+    .card{
+        background: #ffffff;
+        border-radius: 17px;    
+        padding: 10px 15px 10px 10px;
+        text-align: left;
+        box-sizing: border-box;
+    }   
+
+    .bignft{
+        font-weight: 600;
+        font-size: 15px;
+        line-height: 140%;
+        letter-spacing: 0px;
+        margin-top: 13px;
+        margin-bottom: 10px;
+    }
+
+    .bitnft{
+        font-weight: 400;
+        font-size: 10px;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        color: #94A3B8;
+        margin-bottom: 3px;
+    }
+
+    .dopnft{
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 150%;
+        letter-spacing: 0px;
+        display: flex;
+        align-items: center;
+        gap: 2px;
+    }
+
+    .dopnft::before{
+        content: url(/images/mdiethereum.svg);
+    }
+
+    .buttonnft{
+        font-weight: 600;
+        font-size: 10px;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        padding: 11px 17.5px;
+        color: #FFFFFF;
+        background-color: #141416;
+        border-radius: 9px;
+    }
+
+    .flexsmech{
+        display: flex;
+        gap: 28px;
+    }
+
+
+    .normik{
+        width: 102px;
+        height: auto;
+    }
+
+    .controls{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        position: relative;
+        margin-bottom: 30px;
+    }
+
+    .sonic{
+        display: none;
+    }
+
+/* <-----------------------------------------------------------------3SEC---------------------------------------------------------------------> */
+
+    .sec3{
+        margin-top: 77px;
+    }
+
+    .contsec3{
+        max-width: 320px;
+        margin: auto;
+    }
+
+    .h2texsec3{
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 44.75px;
+        letter-spacing: 0px;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 40px;
+    }
+
+
+    .maingrid{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .colgrid{
+        display: grid;
+        grid-template-columns: 1fr auto;
+        padding-bottom: 15px;
+        margin-top: 20px;
+        border-bottom: 2px solid #EBE9E9;
+    }
+
+
+    .flex123{
+        display: flex;
+        align-items: center;
+        gap: 15.5px;    
+    }
+
+    .flex3{
+        display: flex;
+        flex-direction: column;
+        gap:7px;
+    }
+
+    .maintext{
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #93989A;
+    }
+
+    .bigs3{
+        font-weight: 500;
+        font-size: 15.5px;
+        line-height: 140%;
+        letter-spacing: 0px;
+    }
+
+    .smalls3{
+        font-weight: 400;
+        font-size: 12.5px;
+        line-height: 150%;
+        letter-spacing: 0px;
+        color: #64748B;
+    }
+
+    .sigmob{
+        font-weight: 600;
+        font-size: 15.5px;
+        line-height: 140%;
+        letter-spacing: 0px;
+        display: flex;
+        gap: 2px;
+        align-items: center;
+    }
+
+    .sigmob::before{
+        content: url(/images/mdi_ethereum\(1\).svg);
+    }
+
+    .mobcolor{
+        margin-left: 23px;
+        font-weight: 400;
+        font-size: 13.5px;
+        line-height: 150%;
+    }
+
+    .mobgr{
+        color: #10C352;
+    }
+
+    .mobred{
+        color:  #E23333;
+    }
+
+    .asec3{
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+    }
+
+    .sec3link{
+        font-weight: 500;
+        font-size: 12.5px;
+        line-height: 28.5px;
+        letter-spacing: -0.1px;
+        color: #ACADB9;
+        text-decoration: none;
+    }
+
+    .mobicon,
+    .mobtabl{
+        display: block;
+    }
+
+    .rec{
+        display: none;
+    }
+
+    .mobtabl{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+/* <-----------------------------------------------------------------4SEC---------------------------------------------------------------------> */
+
+    .cont4{
+        max-width: 290px;
+        margin: auto;
+    }
+
+    .flex4s{
+        display: flex;
+        gap:35px;
+        flex-direction: column;
+    }
+
+    .fircar{
+        margin-top: 75px;
+        margin-bottom: 0px;
+    }
+
+    .h2sec4{
+        max-width: 193px;
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 125%;
+        letter-spacing: 0px;
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+        margin-bottom: 30px;
+        text-align: center;
+        padding-left: 50px;
+    }
+
+    .butssec4{
+        background: #F9F9F9;
+        border: 2px solid #141416;
+        border-radius: 8.5px;
+        padding: 10.5px;
+        font-size: 10px;
+        line-height: 150%;
+        font-weight: 600;
+        color: #1A202C;
+        cursor: pointer;
+        gap: 8px; 
+    }
+
+    .imgmo{
+        width: 16px;
+        height: auto;
+    }
+
+    .buts4{
+        display: flex;
+        gap: 14px;
+        justify-content: center;
+    }
+
+    .asec4{
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+    }
+
+    .card1{
+        background: #ffffff;
+        border-radius: 23px;    
+        padding: 14px 20px 14px 14px;
+        text-align: left;
+        box-sizing: border-box;
+    }
+
+    .img0{
+        width: auto;
+        height: auto;
+    }
+
+    .bignft1{
+        font-weight: 600;
+        font-size: 21px;
+        line-height: 140%;
+        letter-spacing: 0px;
+        margin-top: 19px;
+        margin-bottom: 14px;
+    }
+
+    .bitnft1{
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        color: #94A3B8;
+        margin-bottom: 5px;
+    }
+
+    .dopnft1{
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0px;
+        display: flex;
+        align-items: center;
+        gap: 2px;
+    }
+
+    .dopnft1::before{
+        content: url(/images/mdiethereum.svg);
+    }
+
+    .buttonnft1{
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        padding: 15px 25px;
+        color: #FFFFFF;
+        background-color: #141416;
+        border-radius: 11px;
+    }
+
+    .mobsec4{
+        display: none;
+    }
+
+/* <-----------------------------------------------------------------5SEC---------------------------------------------------------------------> */
+
+    .cont5{
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .flex5-mob{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .sec5{
+        margin-top: 164px;
+        padding: 0px;
+        border: none;
+    }
+
+    .h3texsec5{
+        max-width: 314px;
+        margin-bottom: 50px;
+    }
+
+    .white{
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 37px;
+        letter-spacing: 0px;
+        color: #C5C5C5;
+    }
+
+    .norm{
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 37px;
+        letter-spacing: 0px;
+        color: #18181B;
+    }
+
+    ul{
+        display: none;
+    }
+
+    .butsec5{
+        margin-top: 82px;
+        padding: 14px 13px;
+        color: #FFFFFF;
+        background-color: #000000;
+        border-radius: 9px;
+        font-size: 11px;
+        line-height: 14px;
+        letter-spacing: 0%;
+    }
+
+    .imgsec5{
+        display: none;
+    }
+
+    .imgsecMob5{
+        display: block;
+        width: 350px;
+        height: auto;
+    }
+
+/* <-----------------------------------------------------------------6 SEC---------------------------------------------------------------------> */
+
+    .sec6{
+        margin-top: 121px;
+    }
+
+    .contsec6{
+        max-width: 315px;
+        border-radius: 15px;
+        background-color: #141416;
+        margin: auto;
+    }
+
+    .flex6-1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .mega{
+        margin: 22px 40px 6px 39px;
+    }
+
+    .flex6{
+        display: flex;
+        gap: 15px;
+    }
+
+    .hsec6{
+        font-weight: 600;
+        font-size: 22.3px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #FFFFFF;
+    }
+
+    .bas6sec{
+        margin-top: 6px;
+        margin-bottom: 25px;
+        font-weight: 500;
+        font-size: 10px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #D4D4D4;
+        opacity: 60%;
+    }
+
+    .whibu{
+        font-weight: 600;
+        font-size: 10.5px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #141416;
+        background-color: #FFFFFF;
+        border-radius: 12.2px;
+        padding: 10px 12.5px;
+    }
+
+    .darkbu{
+        font-weight: 600;
+        font-size: 10.5px;
+        line-height: 130%;
+        letter-spacing: 1%;
+        color: #FFFFFF;
+        background-color: #141416;
+        border: 3px solid #FFFFFF;
+        border-radius: 12.2px;
+        padding: 10px 12.5px;
+    }
+
+    .img6{
+        width: 267px;
+        height: auto;
+        margin-bottom: -100px;
+    }
+
+/* <---------------------------------------------------------------- Footer -------------------------------------------------------------> */
+
+    .footik{
+        background-color: #141416;
+        margin-top: 114px;
+    }
+
+    .contfoot{
+        max-width: 327px;
+        margin: auto;
+    }
+
+    .flexfoot{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding-top: 52px;
+        border-bottom: 1px solid #818181;
+        margin: 0px auto 26px auto;
+    }
+
+    .h3foot{
+        font-weight: 600;
+        font-size: 21.3px;
+        line-height: 130%;
+        letter-spacing: 0px;
+        color: #FFFFFF;
+    }
+
+    footer a{
+        font-weight: 500;
+        font-size: 12.7px;
+        line-height: 19px;
+        letter-spacing: 0px;
+        text-decoration: none;
+        color: #B9B9B9;
+    }
+
+    .footlin{
+        padding-top: 50px;
+        padding-bottom: 32.5px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        padding-right: 215px;
+    }
+
+    .fotex{
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 17.8px;
+        letter-spacing: 0px;
+        color: #999999;
+    }
+
+    .foot2{
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 57.5px;
+    }
+
+    .flexgru{
+        display:none;
+    }
+
+    .fotimg{
+        width: 44px;
+        height: auto;
+    }
+
+    .flexices{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .flexmobf{
+        display: flex;
+        justify-content: space-between;
+        gap: 69px;
     }
 }
